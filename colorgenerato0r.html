@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    div {
+        border: solid black;
+        height: 500px;
+        align-content: center;
+        text-align: center;
+        width: 500px;
+
+    }
+
+    button {
+        margin-top: 10px;
+        margin-left: 20px;
+        background-color: red;
+        color: white;
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+</style>
+<body>
+    <h1>color generator</h1>
+    <div>color generator</div>
+    <button onclick="changeColor()">Change color</button>
+
+    <script>
+        function generateColor()
+        {
+            let r = Math.floor(Math.random()*255);
+            let g = Math.floor(Math.random()*255);
+            let b = Math.floor(Math.random()*255);
+
+            return `rgb(${r},${g},${b})`;
+        }
+
+        function changeC olor()
+         {
+            let newcolor = generateColor();
+            const container = document.querySelector("div");
+            container.style.background = newcolor;
+            container.innertext = newcolor;
+        }
+
+
+
+    </script>
+</body>
+</html>
